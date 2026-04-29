@@ -1,0 +1,11 @@
+node_modules
+**/node_modules
+frontend/dist
+backend/.env.local
+frontend/.env.local
+.git
+.DS_Store
+tests
+vitest.config.ts
+package-lock.json
+**/package-lock.json
