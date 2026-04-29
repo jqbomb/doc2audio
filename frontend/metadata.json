@@ -1,0 +1,4 @@
+{
+  "name": "Doc2Audio",
+  "description": "Convert static documents (PDF, TXT, DOCX, MD) into MP3 audio files using Gemini's advanced text extraction and native audio TTS capabilities."
+}
